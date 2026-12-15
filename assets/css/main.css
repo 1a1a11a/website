@@ -706,6 +706,7 @@ main.mt-5 {
 }
 
 #open-source .section-content > h3,
+#researchHigh .section-content > h3,
 .student-category h3,
 .service-category h3 {
   display: flex;
@@ -720,6 +721,7 @@ main.mt-5 {
 }
 
 #open-source .section-content > h3::after,
+#researchHigh .section-content > h3::after,
 .student-category h3::after,
 .service-category h3::after {
   content: "";
@@ -1048,3 +1050,124 @@ main.mt-5 {
     margin-top: 0 !important;
   }
 }
+
+/* Advice page: annotated example of an AI-generated email */
+.mock-email-figure {
+  margin: 1.25rem 0 1rem;
+}
+.mock-email {
+  background: #fff;
+  border: 1px solid var(--line-strong);
+  border-radius: 0.3rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+.mock-email-header {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+}
+.mock-email-label {
+  display: inline-block;
+  min-width: 4.2rem;
+  color: var(--muted);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.mock-email-body {
+  padding: 0.9rem 1rem 0.4rem;
+}
+.mock-email-body p,
+.mock-email-body ul {
+  margin-bottom: 0.7rem;
+}
+.mock-email mark {
+  background: rgba(165, 28, 48, 0.09);
+  color: inherit;
+  padding: 0.05rem 0.15rem;
+  border-radius: 0.15rem;
+}
+.mock-email-figure figcaption {
+  margin-top: 0.5rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-style: italic;
+}
+.pitfall-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: 0 0.3rem;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  font-style: normal;
+  vertical-align: 0.1em;
+}
+.pitfall-patterns {
+  list-style: none;
+  padding-left: 0;
+}
+.pitfall-patterns li {
+  display: flex;
+  gap: 0.3rem;
+  margin-bottom: 0.45rem;
+}
+.pitfall-patterns .pitfall-badge {
+  flex-shrink: 0;
+  margin: 0.25rem 0.35rem 0 0;
+}
+
+/* Advice page: illustrations for the other pitfalls */
+.mock-cv { list-style: none; padding-left: 0; margin-bottom: 0.6rem; }
+.mock-cv li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.3rem 0; border-bottom: 1px dashed var(--line); }
+.mock-cv li:last-child { border-bottom: 0; }
+.mock-cv mark { white-space: nowrap; }
+.mock-note { color: var(--muted); font-size: 0.82rem; }
+.mock-compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem; }
+.mock-pubs { padding-left: 1.2rem; font-size: 0.85rem; }
+.mock-pubs li { margin-bottom: 0.45rem; }
+.mock-tag { margin-left: 0.4rem; padding: 0.05rem 0.4rem; border-radius: 0.2rem; font-size: 0.7rem; font-weight: 600; }
+.mock-tag-bad { background: rgba(165, 28, 48, 0.12); color: var(--accent); }
+.mock-tag-good { background: rgba(23, 25, 29, 0.08); color: var(--ink); }
+.overcommit-chart { width: 100%; max-width: 640px; height: auto; display: block; font-family: var(--font-sans); }
+.overcommit-chart .ch-grid { stroke: var(--line); stroke-width: 1; }
+.overcommit-chart .ch-axis { fill: var(--muted); font-size: 11px; }
+.overcommit-chart .ch-band { fill: rgba(23, 25, 29, 0.05); }
+.overcommit-chart .ch-promised { stroke: var(--accent); stroke-width: 2; stroke-dasharray: 6 5; }
+.overcommit-chart .ch-delivered { fill: none; stroke: var(--accent); stroke-width: 2.5; }
+.overcommit-chart .ch-honest { fill: none; stroke: var(--ink); stroke-width: 2.5; }
+.overcommit-chart .ch-label { font-size: 11.5px; font-weight: 600; }
+.overcommit-chart .ch-label-promised, .overcommit-chart .ch-label-delivered { fill: var(--accent); }
+.overcommit-chart .ch-label-honest { fill: var(--ink); }
+@media (max-width: 720px) { .mock-compare { grid-template-columns: 1fr; } .mock-cv li { flex-direction: column; gap: 0; } }
+
+/* Advice page: section headings, summary box, jump links */
+.advice-heading {
+  font-size: 1.35rem;
+  margin: 3rem 0 1rem;
+  scroll-margin-top: 1rem;
+}
+.advice-summary {
+  margin: 1.5rem 0 1rem;
+  padding: 1rem 1.25rem 0.4rem;
+  background: var(--surface);
+  border-left: 3px solid var(--accent);
+  border-radius: 0.2rem;
+}
+.advice-summary-title {
+  margin-bottom: 0.4rem;
+  font-weight: 650;
+}
+.advice-summary ul { padding-left: 1.1rem; }
+.advice-summary li { margin-bottom: 0.4rem; }
+.advice-toc { color: var(--muted); font-size: 0.9rem; }
+
+/* Home page research highlights: a card that spans both columns */
+.open-source-grid > .highlight-wide { grid-column: 1 / -1; }
+.open-source-item .open-source-description + .open-source-description { margin-top: 0.6rem; }

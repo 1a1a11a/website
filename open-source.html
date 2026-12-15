@@ -22,13 +22,13 @@
 
   <!-- Preload critical resources -->
   <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" as="style">
-  <link rel="preload" href="assets/css/main.css" as="style">
+  <link rel="preload" href="assets/css/main.css?v=20261214f" as="style">
 
   <!-- Stylesheets -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/main.css?v=20261214f" rel="stylesheet">
 
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
@@ -62,7 +62,7 @@
               <p class="open-source-lead">We release open artifacts so that others can reproduce, extend, and build on
                 our work. Most of them are led and maintained by <a href="students.html">students in the lab</a>.</p>
 
-              <h3>Open-Source Libraries &amp; Tools</h3>
+              <h3>Open-Source Libraries &amp; Systems</h3>
               <div class="open-source-grid">
                 <div class="open-source-item">
                   <div class="open-source-header">
@@ -76,35 +76,27 @@
                     A high-performance, open-source C++ library designed to simulate and analyze cache systems efficiently.
                     It provides a flexible framework for exploring cache design choices and evaluating their impact on performance.
                     Used by more than 100 research institutes and companies worldwide.
+                    <a href="https://github.com/cacheMon/libCacheSim-python" target="_blank">libCacheSim-python</a>
+                    provides Python bindings for rapid experiments (<code>pip install libcachesim</code>), and
+                    <a href="https://github.com/cacheMon/PrefixSim" target="_blank">PrefixSim</a> brings libCacheSim to
+                    LLM serving: it replays real request traces through the KV-block prefix cache of engines such as
+                    vLLM and SGLang to compare eviction policies.
                   </p>
                 </div>
 
                 <div class="open-source-item">
                   <div class="open-source-header">
                     <i class="fab fa-github me-2" aria-hidden="true"></i>
-                    <a href="https://github.com/cacheMon/libCacheSim-python" target="_blank" class="open-source-title">
-                      libCacheSim-python
+                    <a href="https://github.com/HarvardMadSys/hybridInference" target="_blank" class="open-source-title">
+                      HybridInference
                     </a>
-                    <span class="open-source-subtitle">Python bindings for libCacheSim</span>
+                    <span class="open-source-subtitle">Hybrid LLM inference gateway</span>
                   </div>
                   <p class="open-source-description">
-                    Python bindings for libCacheSim, designed for rapid cache-simulation experiments.
-                    Install with <code>pip install libcachesim</code>.
-                  </p>
-                </div>
-
-                <div class="open-source-item">
-                  <div class="open-source-header">
-                    <i class="fab fa-github me-2" aria-hidden="true"></i>
-                    <a href="https://github.com/HarvardMadSys/RouteWise" target="_blank" class="open-source-title">
-                      RouteWise
-                    </a>
-                    <span class="open-source-subtitle">Latency-cost optimization library for LLM routers</span>
-                  </div>
-                  <p class="open-source-description">
-                    An open-source library that LLM routers can use to optimize cost and latency across multiple
-                    providers, from our EuroSys'27 paper. Available on
-                    <a href="https://pypi.org/project/llm-routewise/" target="_blank">PyPI</a> as <code>llm-routewise</code>.
+                    A hybrid LLM inference gateway for local GPUs and cloud APIs. It serves requests on local GPUs
+                    first and sends overflow to cloud providers, with admission control and multi-provider routing
+                    from RouteWise. See <a href="https://hybridinference.org" target="_blank">hybridinference.org</a>
+                    and the <a href="https://doc.hybridinference.org/" target="_blank">documentation</a>.
                   </p>
                 </div>
 
@@ -199,7 +191,7 @@
                     <span class="open-source-subtitle">GPU and LLM serving dashboard</span>
                   </div>
                   <p class="open-source-description">
-                    A public dashboard for some of the GPUs and serving engine behind FreeInference.
+                    A public dashboard for some of the GPUs and serving engines behind FreeInference.
                   </p>
                 </div>
               </div>
