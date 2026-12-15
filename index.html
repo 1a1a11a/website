@@ -230,7 +230,39 @@
           <div class="col-12">
             <h2 class="section-title">Research Areas and Interests</h2>
             <div class="section-content">
-              <!-- making storage systems more sustainable, democratizing access to AI -->
+              <p>My research covers two areas, agentic systems and storage systems, and both start from measuring
+                real systems and their workloads:</p>
+              <ul class="research-areas">
+                <li><strong>Agentic systems</strong>
+                  <ul>
+                    <li>Agent observability: workload understanding [<a href="https://arxiv.org/abs/2608.13573" target="_blank">arXiv'26</a>]
+                      [<a href="papers/preprint26-agentic-sessions.pdf" target="_blank">Preprint'26</a>], and agent trajectories [<a href="https://arxiv.org/abs/2609.07782" target="_blank">arXiv'26</a>]</li>
+                    <li>Systems for agents [<a href="papers/sc26w-hpc-agents.pdf" target="_blank">SC'26 workshop</a>]</li>
+                    <li>LLM serving: hybrid inference [<a href="https://github.com/HarvardMadSys/RouteWise" target="_blank">EuroSys'27</a>], deployed as <a href="https://freeinference.org" target="_blank">FreeInference</a>;
+                      serving bursty workloads [<a href="papers/mlsys26-morphserve.pdf" target="_blank">MLSys'26</a>] [<a href="papers/nsdi27-zero-prefill.pdf" target="_blank">NSDI'27</a>]; and prefix-cache management [<a href="papers/arxiv26-fancy-eviction.pdf" target="_blank">arXiv'26</a>]</li>
+                  </ul>
+                </li>
+                <li><strong>Storage systems</strong>
+                  <ul>
+                    <li>Cache measurement [<a href="papers/osdi20-twemcache.pdf" target="_blank">OSDI'20</a>]
+                      [<a href="papers/hotos23-qdlp.pdf" target="_blank">HotOS'23</a>]
+                      [<a href="https://arxiv.org/abs/2404.16219" target="_blank">VALUETOOLS'24</a> <i class="fas fa-trophy award-icon" aria-hidden="true"></i>]
+                      [<a href="papers/vldb26-lazy-promotion.pdf" target="_blank">VLDB'26</a> <i class="fas fa-trophy award-icon" aria-hidden="true"></i>]</li>
+                    <li>Cache eviction algorithms [<a href="papers/sosp23-s3fifo.pdf" target="_blank">SOSP'23</a>]
+                      [<a href="papers/nsdi24-sieve.pdf" target="_blank">NSDI'24</a> <i class="fas fa-trophy award-icon" aria-hidden="true"></i>]
+                      [<a href="papers/osdi26-lah.pdf" target="_blank">OSDI'26</a>]
+                      [<a href="papers/arxiv26-sr-gadgets.pdf" target="_blank">arXiv'26</a>]</li>
+                    <li>Cache systems [<a href="papers/nsdi21-segcache.pdf" target="_blank">NSDI'21</a> <i class="fas fa-trophy award-icon" aria-hidden="true"></i>]
+                      [<a href="papers/sosp21-kangaroo.pdf" target="_blank">SOSP'21</a> <i class="fas fa-trophy award-icon" aria-hidden="true"></i>]</li>
+                    <li>Sustainable storage: 
+                      model storage [<a href="papers/nsdi26-zipllm.pdf" target="_blank">NSDI'26</a>][<a href="papers/sosp26-tensordex.pdf" target="_blank">SOSP'26</a> <i class="fas fa-trophy award-icon" aria-hidden="true"></i>]
+                      and AI-generated data [<a href="papers/nsdi27-latentstore.pdf" target="_blank">NSDI'27</a>]
+                      </li>
+                  </ul>
+                </li>
+              </ul>
+              <!-- Earlier list, kept for reference:
+              <!~~ making storage systems more sustainable, democratizing access to AI ~~>
               <p>Storage systems and machine learning systems with a focus on efficiency, scalability, and robustness:
               </p>
               <ul class="research-areas">
@@ -258,9 +290,9 @@
                       Storage for large models [<a href="papers/nsdi26-zipllm.pdf" target="_blank">NSDI'26</a>]
                       [<a href="https://arxiv.org/abs/2604.17104" target="_blank">SOSP'26</a> <i class="fas fa-trophy award-icon" aria-hidden="true"></i>]
                     </li>
-                    <!-- <li>
+                    <!~~ <li>
                       Storage for AI-generated content [<a href="" target="_blank">NSDI'27</a>][<a href="" target="_blank">SIGMOD'27</a>]
-                    </li> -->
+                    </li> ~~>
                   </ul>
                 </li>
                 <li>
@@ -277,16 +309,17 @@
                   [<a href="https://www.usenix.org/conference/osdi26/presentation/xia" target="_blank">OSDI'26</a>]
 
                 </li>
-                <!-- <li>Application-Machine Learning co-design for systems (practical machine learning for systems) [<a
+                <!~~ <li>Application-Machine Learning co-design for systems (practical machine learning for systems) [<a
                     href="papers/socc17-mithril.pdf" target="_blank">SOCC'17</a>]
                     [<a
                     href="papers/osdi20-pacemaker.pdf" target="_blank">OSDI'20</a>]
-                </li> -->
-                <!-- <li><strong>Performance optimization</strong> and sustainability of microservices and serverless
+                </li> ~~>
+                <!~~ <li><strong>Performance optimization</strong> and sustainability of microservices and serverless
                   architecture [<a href="https://dl.acm.org/doi/abs/10.1145/3620678.3624787"
                     target="_blank">SOCC'23</a>]</li>
-                <li>Reliable large model inference on wimpy hardware (system for machine learning)</li> -->
+                <li>Reliable large model inference on wimpy hardware (system for machine learning)</li> ~~>
               </ul>
+              -->
             </div>
           </div>
         </div>
@@ -307,9 +340,9 @@
                     <span class="open-source-subtitle">Hybrid LLM serving, deployed as a free inference service</span>
                   </div>
                   <p class="open-source-description">
-                    <strong>HybridInference</strong> is a hybrid LLM inference gateway. It serves requests on local GPUs
-                    first and sends overflow to cloud APIs, with admission control and multi-provider routing from
-                    RouteWise (EuroSys'27). See the <a href="https://doc.hybridinference.org/" target="_blank">documentation</a>
+                    <strong>HybridInference</strong> democratizes LLM inference through local&ndash;remote coordination. It
+                    maximizes local GPU utilization and offloads peak load to remote providers while keeping performance
+                    high, with multi-provider routing from RouteWise (EuroSys'27). See the <a href="https://doc.hybridinference.org/" target="_blank">documentation</a>
                     and <a href="https://github.com/HarvardMadSys/hybridInference" target="_blank">code</a>.
                   </p>
                   <p class="open-source-description">
@@ -376,44 +409,26 @@
               <p>We release open artifacts so that others can reproduce, extend, and build on our work. Most of them are
                 led and maintained by <a href="students.html">students in the lab</a>.</p>
               <ul>
-                <li><strong>Open-source libraries and systems</strong>
+                <li><strong>Open code</strong>
                   <ul>
-                    <li><a href="https://github.com/1a1a11a/libCacheSim" target="_blank">libCacheSim</a> &mdash; a
-                      high-performance library for building cache simulators, used by more than 100 research institutes and
-                      companies, with <a href="https://github.com/cacheMon/libCacheSim-python" target="_blank">Python
-                        bindings</a> (<code>pip install libcachesim</code>) and
-                      <a href="https://github.com/cacheMon/PrefixSim" target="_blank">PrefixSim</a>, a simulator for the
-                      KV-block prefix cache of LLM serving engines</li>
-                    <li><a href="https://hybridinference.org" target="_blank">HybridInference</a> &mdash;
-                      a hybrid LLM inference gateway that serves requests on local GPUs first and sends overflow to
-                      cloud APIs (<a href="https://github.com/HarvardMadSys/hybridInference" target="_blank">code</a>,
-                      <a href="https://doc.hybridinference.org/" target="_blank">docs</a>)</li>
+                    <li><a href="https://github.com/1a1a11a/libCacheSim" target="_blank">libCacheSim</a> &mdash; a fast cache simulator used by 100+ institutes and companies, with <a href="https://github.com/cacheMon/libCacheSim-python" target="_blank">Python bindings</a> and <a href="https://github.com/cacheMon/PrefixSim" target="_blank">PrefixSim</a> for LLM prefix caches</li>
+                    <li><a href="https://github.com/HarvardMadSys/agentic-hpc-dashboard" target="_blank">Agent Observatory</a> &mdash; shows what coding agents do on shared HPC login nodes</li>
+                    <li><a href="https://hybridinference.org" target="_blank">HybridInference</a> &mdash; democratizes LLM inference through local&ndash;remote coordination at peak load, maximizing local GPU utilization while keeping performance high (<a href="https://github.com/HarvardMadSys/hybridInference" target="_blank">code</a>, <a href="https://doc.hybridinference.org/" target="_blank">docs</a>)</li>
                   </ul>
                 </li>
-                <li><strong>Open datasets</strong>
+                <li><strong>Services</strong>
                   <ul>
-                    <li><a href="https://github.com/cacheMon/cache_dataset" target="_blank">Cache trace dataset</a>
-                      &mdash; a large open collection of key-value, object/CDN, and block cache traces (2007&ndash;2025)
-                      from Meta, Twitter, Alibaba, Tencent, and others</li>
-                    <li><a href="https://arxiv.org/abs/2608.13573" target="_blank">LLM serving trace dataset</a> &mdash; one year of
-                      production LLM serving traces <span class="text-muted">(coming soon)</span></li>
-                    <li><a href="https://trace.agentic-system.org" target="_blank">FreeInference Agentic Dataset</a> &mdash;
-                      production coding-agent sessions across 13 agent harnesses, with a session explorer; a version
-                      with full sanitized prompts and responses is <span class="text-muted">coming soon</span></li>
+                    <li><a href="https://freeinference.org" target="_blank">FreeInference</a> &mdash; a free, OpenAI- and Anthropic-compatible API for open-source models</li>
+                    <li><a href="https://traceViz.org" target="_blank">traceViz</a> &mdash; visualize storage and cache workloads and simulate caches on them</li>
+                    <li><a href="https://doc.agent.hybridinference.org/" target="_blank">Cloud Agent</a> &mdash; coding agents in cloud sandboxes that show what your prompts miss and rewrite drafts into complete prompts</li>
                   </ul>
                 </li>
-                <li><strong>Free services</strong>
+                <li><strong>Open data</strong>
                   <ul>
-                    <li><a href="https://freeinference.org" target="_blank">FreeInference</a> &mdash; a free,
-                      OpenAI- and Anthropic-compatible inference API for frontier open-source models, aimed at
-                      research, teaching, and prototyping</li>
-                    <li><a href="https://traceViz.org" target="_blank">traceViz</a> &mdash; a web tool for visualizing
-                      and exploring storage and cache workloads</li>
-                  </ul>
-                </li>
-                <li><strong>Open infrastructure</strong>
-                  <ul>
-                    <li><a href="https://openinfra.freeinference.org" target="_blank">OpenInfra</a> &mdash; a public dashboard for some of the GPUs and serving engines behind FreeInference</li>
+                    <li><a href="https://github.com/cacheMon/cache_dataset" target="_blank">Cache trace dataset</a> &mdash; key-value, CDN, and block cache traces (2007&ndash;2025) from Meta, Twitter, Alibaba, Tencent, and others</li>
+                    <li><a href="https://data.agentic-system.org/" target="_blank">LLM serving trace dataset</a> &mdash; one year of production LLM serving traces</li>
+                    <li><a href="https://agent-traces.freeinference.org/" target="_blank">FreeInference Agentic Dataset</a> &mdash; production coding-agent sessions across 13 agent harnesses</li>
+                    <li><a href="https://openinfra.freeinference.org" target="_blank">OpenInfra</a> &mdash; live GPU and serving metrics from FreeInference</li>
                   </ul>
                 </li>
               </ul>
